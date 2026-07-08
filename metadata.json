@@ -1,0 +1,8 @@
+{
+  "name": "Oriental Ladies Gym and Salon",
+  "description": "Exclusive ladies-only fitness gym and beauty salon in Karachi, featuring fitness packages, premium hair treatments, and personal trainer guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
